@@ -3,7 +3,7 @@
 Installable Android release for Jobix.
 
 <p>
-  <a href="https://jobix-two.vercel.app">Open Jobix Web</a>
+  <a href="https://www.jobixapp.com/">Open Jobix Web</a>
   ·
   <a href="https://github.com/ilyassbourass/jobix-mobile-release/releases/latest">Download APK</a>
 </p>
@@ -19,7 +19,7 @@ Installable Android release for Jobix.
 - Target Android: API 36
 - CPU: arm64-v8a phones
 - Backend: `https://jobix.onrender.com/api`
-- Web version: `https://jobix-two.vercel.app`
+- Web version: `https://www.jobixapp.com/`
 
 This public repository is only for the README, screenshots, and APK release
 downloads. The mobile source code is kept in a private repository.
