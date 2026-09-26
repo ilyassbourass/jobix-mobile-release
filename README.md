@@ -5,7 +5,7 @@ Installable Android release for Jobix.
 <p>
   <a href="https://www.jobixapp.com/">Open Jobix Web</a>
   ·
-  <a href="https://github.com/ilyassbourass/jobix-mobile-release/releases/latest">Download APK</a>
+  <a href="https://github.com/ilyassbourass/jobix-mobile/releases/latest">Download APK</a>
 </p>
 
 <img src="./screenshots/jobix-home-mobile.png" alt="Jobix mobile web preview" width="320" />
